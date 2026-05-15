@@ -1,0 +1,9 @@
+.active {
+  color: rgb(58, 216, 137);
+  background-color: rgb(124, 32, 178);
+}
+
+.non-active {
+  color: rgb(224, 151, 41);
+  background-color: rgb(112, 14, 47);
+}
